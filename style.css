@@ -1,0 +1,100 @@
+body {
+    background-color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.card-profile{
+    background-color: lightcyan;
+    width: 350px;
+    padding: 20px;
+    margin: 25px auto;
+    border: 1px solid black;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 3px 3px 10px gray;
+}
+
+.card-skill {
+    background-color: lightblue;
+    width: 350px;
+    padding: 20px;
+    margin: 25px auto;
+    border: 1px solid black;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 3px 3px 10px gray;
+}
+
+.card-contact {
+    background-color: lightgoldenrodyellow;
+    width: 350px;
+    padding: 20px;
+    margin: 25px auto;
+    border: 1px solid black;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 3px 3px 10px gray;
+}
+
+.card-profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 90px;
+    border: 2px solid black;
+}
+
+.card-profile {
+    color: midnightblue;
+    font-weight: bolder;
+    margin-top: 10px;
+}
+
+.card-profile p {
+    font-size: medium;
+    color: #333;
+    margin: 10px 0;
+}
+
+.card-title {
+    font-size: x-large;
+    color: saddlebrown;
+    margin: 10px 0;
+}
+
+.card-skill ul {
+    text-align: left;
+    margin-left: 70px;
+}
+
+.card-contact a {
+    color: blue;
+    text-decoration: none;
+}
+
+.card-contact a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+li::marker {
+    color: beige;
+    font-size: xx-large;
+}
+
+p::first-letter {
+    color: purple;
+    font-size: x-large;
+}
+
+footer {
+    text-align: center;
+    margin-bottom: 20px;
+}
